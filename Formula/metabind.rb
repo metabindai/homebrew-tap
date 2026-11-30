@@ -5,21 +5,21 @@ class Metabind < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/metabindai/homebrew-tap/releases/download/v0.10.21/metabind-darwin-arm64.tar.gz"
-      sha256 "104a60f435bc4701c2e10116b6e7836b1d21186eebc9b6d5a5345f6e8c9ab0b9"
+      url "https://github.com/metabindai/homebrew-tap/releases/download/v0.10.22/metabind-darwin-arm64.tar.gz"
+      sha256 "188992cd895a936a3a9433fd10ea27a15f33ef0416f8e91619b297fc9dd2e73e"
     else
-      url "https://github.com/metabindai/homebrew-tap/releases/download/v0.10.21/metabind-darwin-x64.tar.gz"
-      sha256 "63ba80864b61d5f78299bc4071a1ecea36bc79b6546a8bf47821e9fa0d2d48a0"
+      url "https://github.com/metabindai/homebrew-tap/releases/download/v0.10.22/metabind-darwin-x64.tar.gz"
+      sha256 "11c481da17cd177fcafc1dc34560ea800c7243639fd30adafeb40e1ad160540d"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/metabindai/homebrew-tap/releases/download/v0.10.21/metabind-linux-arm64.tar.gz"
-      sha256 "604a18db5ee5c5ad4f05ea4ad5bdcb887604846cb4b801fac1b01ac50831804c"
+      url "https://github.com/metabindai/homebrew-tap/releases/download/v0.10.22/metabind-linux-arm64.tar.gz"
+      sha256 "f3e5e3552119d8cf912293fca55d08de5063dfd115e524e6f5c46f782f04cd79"
     else
-      url "https://github.com/metabindai/homebrew-tap/releases/download/v0.10.21/metabind-linux-x64.tar.gz"
-      sha256 "89c1816c5eab08fc05b36d388b7e6303b4e29692700cd6e0870455046c1a8894"
+      url "https://github.com/metabindai/homebrew-tap/releases/download/v0.10.22/metabind-linux-x64.tar.gz"
+      sha256 "b2baf509921c014c6318c14b70ea19508527fed0a996cc27e7c94848a4d8ca19"
     end
   end
 
@@ -30,6 +30,6 @@ class Metabind < Formula
   end
 
   test do
-    assert_match "0.10.21", shell_output("#{bin}/metabind --version")
+    assert_match "0.10.22", shell_output("#{bin}/metabind --version")
   end
 end
